@@ -28,14 +28,16 @@ The objective of this lab is to understand how AWS Identity and Access Managemen
 - Explored IAM groups: EC2-Admin, EC2-Support, S3-Support  
 - Inspected managed and inline policies attached to groups  
 **Screenshot:**  
-(Add screenshot here)
+<img width="790" height="375" alt="image" src="https://github.com/user-attachments/assets/319f245a-48cc-47a9-aea9-f568ad1cbb8e" />
+
 
 ### Task 2: Add Users to Groups
 - Added user-1 to the S3-Support group  
 - Added user-2 to the EC2-Support group  
 - Added user-3 to the EC2-Admin group  
 **Screenshot:**  
-(Add screenshot here)
+<img width="807" height="424" alt="image" src="https://github.com/user-attachments/assets/f8a8a743-05c1-42e4-9352-208682e32340" />
+
 
 ### Task 3: Test IAM User Permissions
 - Logged in using IAM sign-in URL  
@@ -43,7 +45,8 @@ The objective of this lab is to understand how AWS Identity and Access Managemen
 - Verified EC2 read-only access for user-2  
 - Verified EC2 administrative access for user-3  
 **Screenshot:**  
-(Add screenshot here)
+<img width="375" height="162" alt="image" src="https://github.com/user-attachments/assets/7db8fec6-4c00-4f34-a58d-c7d7278e997b" />
+
 
 
 ## Workflow
@@ -66,6 +69,7 @@ This lab provided hands-on experience with AWS IAM by demonstrating how organiza
 
 
 ## Author
-**Name:** Your Name and (Reg No)
+**Name:** SAIMURUGESH N S and (Reg No)
+REG.NO  212225060240
 **Course:** Introduction to Cloud Computing  
 
